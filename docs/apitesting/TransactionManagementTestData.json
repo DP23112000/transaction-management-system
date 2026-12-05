@@ -1,0 +1,58 @@
+[
+  {
+    "userId": "USER_POSTMAN_001",
+    "amount": 2500.50,
+    "type": "CREDIT",
+    "status": "SUCCESS",
+    "transactionDate": "2026-12-06T10:30:00"
+  },
+  {
+    "userId": "USER_POSTMAN_001",
+    "amount": 750.25,
+    "type": "DEBIT",
+    "status": "SUCCESS",
+    "transactionDate": "2026-12-06T10:40:00"
+  },
+  {
+    "userId": "USER_POSTMAN_001",
+    "amount": 500.00,
+    "type": "CREDIT",
+    "status": "FAILED",
+    "transactionDate": "2026-12-06T10:50:00"
+  },
+  {
+    "userId": "USER_POSTMAN_001",
+    "amount": 1200.00,
+    "type": "DEBIT",
+    "status": "FAILED",
+    "transactionDate": "2026-12-06T11:00:00"
+  },
+  {
+    "userId": "USER_POSTMAN_002",
+    "amount": 3000.00,
+    "type": "CREDIT",
+    "status": "SUCCESS",
+    "transactionDate": "2026-12-06T11:10:00"
+  },
+  {
+    "userId": "USER_POSTMAN_002",
+    "amount": 450.00,
+    "type": "DEBIT",
+    "status": "SUCCESS",
+    "transactionDate": "2026-12-06T11:20:00"
+  },
+  {
+    "userId": "USER_POSTMAN_003",
+    "amount": 850.00,
+    "type": "CREDIT",
+    "status": "FAILED",
+    "transactionDate": "2026-12-06T11:30:00"
+  },
+  {
+    "userId": "USER_POSTMAN_003",
+    "amount": 200.00,
+    "type": "DEBIT",
+    "status": "SUCCESS",
+    "transactionDate": "2026-12-06T11:40:00"
+  }
+]

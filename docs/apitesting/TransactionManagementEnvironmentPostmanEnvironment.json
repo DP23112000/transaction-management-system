@@ -1,0 +1,21 @@
+{
+	"id": "bc0e8c44-e4b3-4e62-8884-9913bf2652ec",
+	"name": "Transaction Management Environment",
+	"values": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "userId",
+			"value": "USER_POSTMAN_001",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-06T10:22:18.013Z",
+	"_postman_exported_using": "Postman/11.65.4"
+}
